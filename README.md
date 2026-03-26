@@ -1,157 +1,169 @@
-📊 Power BI Business Analytics Dashboard Suite
+# 📊 Power BI MCP Modeling Using Claude
 
-An end-to-end Power BI analytics project that delivers a complete business intelligence solution, covering sales, product, customer, store, and executive performance insights.
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Claude%20AI-MCP-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DAX-Advanced-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Dashboards-6-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Schema-Star%20Model-green?style=for-the-badge" />
+</p>
 
-This project demonstrates data modeling, advanced DAX analytics, and interactive dashboard design using Power BI, with AI-assisted development through Claude + Power BI Modeling MCP Server.
+> An end-to-end **AI-assisted Power BI Business Intelligence solution** — integrating Claude AI via the Power BI Modeling MCP Server to design a Star Schema data model, build advanced DAX measures, and deliver 6 interactive executive dashboards covering Sales, Products, Customers, Stores, and KPIs.
 
-🚀 Project Overview
+---
 
-This project includes 6 interactive dashboards designed to analyze business performance from multiple perspectives.
+## 🚀 Project Overview
 
-Dashboards Included
+This project demonstrates how **modern BI development combines traditional data modeling with AI tooling** to accelerate the analytics workflow. Using **Claude AI + Power BI Modeling MCP Server**, complex DAX measures were generated through natural language, while the data model, dashboard design, and business logic were crafted manually for full control and accuracy.
 
-1️⃣ Sales Analysis Dashboard
-Analyze revenue trends, profit margins, and sales performance.
+The result is a complete **Business Analytics Dashboard Suite** — ready for real executive and operational use.
 
-2️⃣ Product Analysis Dashboard
-Evaluate product categories, quantities sold, and product profitability.
+---
 
-3️⃣ Customer Analysis Dashboard
-Understand customer behavior, segmentation, and revenue contribution.
+## 🤖 AI Integration — Claude + Power BI MCP Server
 
-4️⃣ Sales Executive Dashboard
-Track performance of sales representatives and regional contributions.
+This project uses **Claude AI** connected via the **Power BI Modeling MCP Server** to supercharge the BI development workflow.
 
-5️⃣ Store Performance Dashboard
-Monitor store-level performance, branches, and regional distribution.
+| What Claude MCP Did | Benefit |
+|---|---|
+| Natural language interaction with the Power BI semantic model | No need to manually write every DAX expression from scratch |
+| AI-generated complex DAX measures | Faster and more accurate formula building |
+| Organized and structured measure tables | Cleaner, maintainable report architecture |
+| Rapid iteration on KPI logic | Reduced development time significantly |
 
-6️⃣ KPI Analysis Dashboard
-A consolidated executive view of key business metrics.
+> The data modeling, dashboard design, visual layout, and analytical structure were all built and validated manually — Claude MCP accelerated the workflow, not replaced it.
 
-🏗 Data Model
+---
 
-The project uses a Star Schema Data Model for efficient analytics.
+## 🏗️ Data Model — Star Schema
 
-Fact Table
+The project uses a **Star Schema** for high-performance aggregations and scalable analytics.
 
-fact_sales
+```
+                        ┌─────────────────┐
+                        │   fact_sales    │  ← Central Fact Table
+                        └────────┬────────┘
+            ┌───────────┬────────┼────────┬───────────┐
+            ▼           ▼        ▼        ▼           ▼
+     dim_customers  dim_products dim_date dim_stores  dim_sales_reps
+```
 
-Dimension Tables
+### Dimension Tables
 
-dim_customers
+| Table | Description |
+|---|---|
+| `dim_customers` | Customer profiles, segments, and demographics |
+| `dim_products` | Product categories, names, and pricing |
+| `dim_date` | Date intelligence — year, month, quarter, week |
+| `dim_stores` | Store details, regions, and branch info |
+| `dim_sales_reps` | Sales representative profiles and regions |
 
-dim_products
+### Fact Table
 
-dim_sales_reps
+| Table | Description |
+|---|---|
+| `fact_sales` | Transaction-level sales data — revenue, quantity, profit |
 
-dim_stores
+---
 
-dim_date
+## 📐 Dashboards — 6 Interactive Views
 
-This model enables high-performance aggregations and scalable analytics.
+### 1️⃣ Sales Analysis Dashboard
+Analyze revenue trends, profit margins, and overall sales performance over time with time intelligence filters.
 
-📐 Key Metrics Implemented
+### 2️⃣ Product Analysis Dashboard
+Evaluate product categories, quantities sold, top-performing SKUs, and product-level profitability.
 
-The dashboards include multiple business metrics such as:
+### 3️⃣ Customer Analysis Dashboard
+Understand customer behavior, segmentation, revenue contribution, and retention patterns.
 
-Total Revenue
+### 4️⃣ Sales Executive Dashboard
+Track performance of individual sales representatives, regional contributions, and target vs. actuals.
 
-Total Sales
+### 5️⃣ Store Performance Dashboard
+Monitor store-level performance, branch comparisons, and regional distribution of sales.
 
-Total Profit
+### 6️⃣ KPI Analysis Dashboard
+A consolidated executive view of all critical business KPIs in a single command-center layout.
 
-Profit Margin %
+---
 
-Average Order Value
+## 📈 Key DAX Metrics Implemented
 
-Revenue per Customer
+| Metric | Category |
+|---|---|
+| Total Revenue | Sales |
+| Total Sales | Sales |
+| Total Profit | Profitability |
+| Profit Margin % | Profitability |
+| Average Order Value | Sales |
+| Revenue per Customer | Customer |
+| Profit per Store | Store |
+| Revenue per Product | Product |
+| Transactions per Sales Rep | Executive |
+| Customer Segmentation Insights | Customer |
+| Product Category Performance | Product |
 
-Profit per Store
+> All metrics were built as reusable **DAX measures** in structured measure tables for clean, maintainable report architecture.
 
-Revenue per Product
+---
 
-Transactions per Sales Representative
+## 🎨 Dashboard Features
 
-Customer Segmentation Insights
+- ✅ Interactive filters and slicers across all 6 dashboards
+- ✅ Time intelligence — YTD, MTD, MoM, YoY comparisons
+- ✅ Multi-level drill-through analysis
+- ✅ KPI cards with conditional formatting
+- ✅ Region, product, and customer segmentation views
+- ✅ Executive-level summary and operational-level detail views
+- ✅ Cross-filtering and dynamic visuals
 
-Product Category Performance
+---
 
-All calculations were implemented using DAX measures.
+## 🗂️ Project Files
 
-🤖 AI Integration – Claude + MCP
+| File | Description |
+|---|---|
+| `dim_customers.csv` | Customer dimension dataset |
+| `dim_products.csv` | Product dimension dataset |
+| `dim_date.csv` | Date dimension dataset |
+| `dim_stores.csv` | Store dimension dataset |
+| `dim_sales_reps.csv` | Sales rep dimension dataset |
+| `Sales_Report_MCP_Modeling.pdf` | Full project report with dashboard insights |
+| `README.md` | Project documentation |
 
-This project integrates Claude AI with the Power BI Modeling MCP Server to enhance the analytics development workflow.
+---
 
-How it was used
+## 🛠️ Tools & Technologies
 
-Natural language interaction with the Power BI semantic model
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/DAX-Data%20Analysis%20Expressions-orange?style=flat" />
+  <img src="https://img.shields.io/badge/Star%20Schema-Data%20Modeling-green?style=flat" />
+  <img src="https://img.shields.io/badge/Claude%20AI-MCP%20Integration-blueviolet?style=flat" />
+  <img src="https://img.shields.io/badge/Power%20BI%20MCP%20Server-AI%20Assisted-blue?style=flat" />
+  <img src="https://img.shields.io/badge/CSV-Data%20Sources-lightgrey?style=flat" />
+</p>
 
-Faster generation of complex DAX measures
+---
 
-Better organization of measure tables
+## 💡 Key Learnings
 
-Improved development efficiency
+- How to design a **production-grade Star Schema** for scalable Power BI analytics
+- Building **advanced DAX measures** for time intelligence, segmentation, and KPI tracking
+- Integrating **Claude AI via MCP** into a real BI development workflow for faster iteration
+- Structuring a multi-dashboard BI suite for both **executive and operational audiences**
+- How AI-assisted development can **accelerate BI delivery** without compromising quality
 
-While AI assisted with DAX generation, the data modeling, dashboard design, and analytical structure were built manually.
+---
 
-🎨 Dashboard Features
+## 👤 Author
 
-✔ Interactive filters and slicers
-✔ Multi-level business analysis
-✔ KPI performance monitoring
-✔ Time intelligence insights
-✔ Region, product, and customer segmentation
-✔ Executive-level analytics views
+**Hari Ganesh S A**
+- GitHub: [@HariGanesh2003](https://github.com/HariGanesh2003)
 
-🛠 Tools & Technologies
+---
 
-Power BI Desktop
-
-DAX (Data Analysis Expressions)
-
-Star Schema Data Modeling
-
-Claude AI
-
-Power BI Modeling MCP Server
-
-📂 Project Structure
-PowerBI-Business-Analytics/
-│
-├── PowerBI_Report.pbix
-├── Screenshots/
-│   ├── Sales_Dashboard.png
-│   ├── Product_Dashboard.png
-│   ├── Customer_Dashboard.png
-│   ├── Sales_Executive_Dashboard.png
-│   ├── Store_Performance_Dashboard.png
-│   └── KPI_Dashboard.png
-│
-└── README.md
-📸 Dashboard Preview
-
-(Add screenshots of your dashboards here)
-
-📈 Skills Demonstrated
-
-Business Intelligence Development
-
-Power BI Dashboard Design
-
-Data Modeling (Star Schema)
-
-Advanced DAX Calculations
-
-AI-Assisted Analytics Development
-
-Data Visualization Best Practices
-
-💡 Key Learning
-
-This project demonstrates how modern BI workflows combine traditional data modeling with AI tools to accelerate analytics development and build scalable dashboards.
-
-🔗 Connect With Me
-
-If you found this project interesting or have suggestions, feel free to connect with me on LinkedIn.
-
-⭐ If you like this project, consider giving the repository a star!
+<p align="center">
+  <i>Built with Power BI + Claude AI MCP — where Business Intelligence meets Artificial Intelligence ⚡</i>
+</p>
